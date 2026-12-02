@@ -8,7 +8,7 @@
 public class Game
 {
     // instance variables - replace the example below with your own
-    private String title;
+    private String GameName;
     private Platform platform;
     private Genre genre;
     private AgeRating ageRating;

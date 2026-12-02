@@ -1,4 +1,6 @@
 import java.util.ArrayList;
+import java.util.*;
+import java.util.HashMap;
 
 /**
  * Write a description of class Library here.
@@ -9,15 +11,70 @@ import java.util.ArrayList;
 public class Library
 {
     // instance variables - replace the example below with your own
-    private String name;
-    private ArrayList<Game>Library;
-
+    private String gameSession;
+    private String game;
+    private ArrayList<Game>games;
+    private HashMap<String, Double>sessions;
     /**
      * Constructor for objects of class Library
      */
-    public Library()
-    {
-        // initialise instance variables
+    public Library(String gameName)
+    { this.game = gameName;
+      this.games = new ArrayList<>();
+      this.sessions = new HashMap<>();
+    
+        
+    }
+    //to add game in the collection of the ArrayList
+    public void addGame(Game game){
+    games.add(game);
+        
+    }
+    //
+    public void listByGenre(Genre genre){
+        for(Game game:games){
+            if(game.getGenre().equals(genre)){
+                System.out.println(game.toString());
+                
+            }
+        }
+    }
+    //
+    public void listByPlatform(Platform platform){
+        for(int i= 0; i < games.size(); i++){
+            Game game = game.get(i);
+            
+            if(game.getPlatform.equals(platform)){
+            System.out.println(game);
+            }
+        }
+    }
+    //
+    public void listByAgeRating(AgeRating ageRating){
+      for(Game game: games){
+          if (game.getAgeRating() == ageRating) {
+              System.out.println(game);
+          }
+      }
+    }
+    
+    public void listTopRatedGames(){
+    
+    }
+    
+    public String findGame(String gameName){
+        return gameName;  
+    }
+    
+    public void addSession(GameSession gameSession){
+    
+    }
+    
+    public void printSessionLog(){
+    }
+    
+    public void listAllGames(){
         
     }
 }
+ 
