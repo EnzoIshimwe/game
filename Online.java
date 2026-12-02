@@ -23,4 +23,14 @@ public class Online extends Game
     {
         return "Server name: " + serverName;
     }
-}
+     public boolean equals(Object obj)
+    {
+        if (obj instanceof Online)
+    {
+        Online game = (Online) obj;
+        
+        return serverName.equals(game.serverName);
+    }
+    return false;   
+    }
+} 

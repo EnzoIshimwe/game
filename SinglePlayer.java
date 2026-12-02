@@ -32,4 +32,14 @@ public class SinglePlayer extends Game
     {
         return "story progress: " +  storyProgress + "%";
     }
-}
+    //checks if players have the same story progress
+    public boolean equals(Object obj)
+    {
+    SinglePlayer player = (SinglePlayer) obj;  
+        if (storyProgress == player.storyProgress)
+    {
+        return true;
+    }
+    return false;   
+    }
+} 

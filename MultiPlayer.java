@@ -32,4 +32,15 @@ public class MultiPlayer extends Game
     {
         return "Player count: " +  playerCount;
     }
-}
+     //checks if players have the same story progress
+    public boolean equals(Object obj)
+    {
+        if (obj instanceof MultiPlayer)
+    {
+        MultiPlayer game = (MultiPlayer) obj;
+        
+        return playerCount == game.playerCount;
+    }
+    return false;   
+    }
+} 
