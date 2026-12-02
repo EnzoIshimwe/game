@@ -13,11 +13,14 @@ public class Online extends Game
      /**
      * Constructor for objects of class Online
      */
-    public Online()
+     public void setServerName(String serverName)
     {
-        // initialise instance variables
-      
+        this.serverName = serverName;
     }
 
-   
+    // Returns the server name as string
+    public String toString()
+    {
+        return "Server name: " + serverName;
+    }
 }
