@@ -1,11 +1,11 @@
-# Game Library
+Game Library
 
-## Description
+Description
 
 This project is a text-based game library made in Java.
 It allows users to manage and explore a collection of games.
 
-## Features
+Features
 
 - View all games
 - Search games by genre, platform, or age rating
@@ -13,7 +13,7 @@ It allows users to manage and explore a collection of games.
 - Record game sessions
 - Add new games
 
-## Classes
+Classes
 
 - GameLibrary: Stores and manages games.
 - Game: Contains the information shared by all games.
@@ -22,13 +22,13 @@ It allows users to manage and explore a collection of games.
 - OnlineGame: Represents an online game.
 - GameSession: Records a game and the time played.
 
-## Enums
+Enums
 
 - Genre: The type of game, such as RPG, sports, or action.
 - Platform: Where the game is played, such as PC or PlayStation.
 - AgeRating: The recommended age rating for a game.
 
-## Technologies
+Technologies
 
 - Java
 - ArrayList
