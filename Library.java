@@ -14,7 +14,7 @@ public class Library
     private String gameSession;
     private String game;
     private ArrayList<Game>games;
-    private HashMap<String, Double>sessions;
+    private HashMap<String, String>sessions;
     /**
      * Constructor for objects of class Library
      */
@@ -76,7 +76,7 @@ public class Library
     
     public void addSession(GameSession gameSession){
         sessions.put(gameSession.getPlaytime(),
-                     gameSession.getnameSession());
+                     gameSession.getNameSession());
     
     }
     
@@ -89,7 +89,7 @@ public class Library
     
     public void listAllGames(){
         for(Game game: games) {
-           Systm.out.println(game.toString()); 
+           System.out.println(game.toString()); 
         }
     }
 }

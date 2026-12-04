@@ -13,7 +13,8 @@ public class GameSession
     private double durationSeconds;
     private long StartTime;
     private boolean running;
-    private String sessionName;
+    private String nameSession;
+    private String playtime;
     
     /**
      * Constructor for objects of class GameSession
@@ -28,7 +29,8 @@ public class GameSession
     }
     public Game getGame(){return game;}
     public void setGame(Game game){this.game = game;}
-    public String getSessionName(){return sessionName;}
+    public String getNameSession(){return nameSession;}
+    public String getPlaytime(){return playtime;}
     public void startSession(){
         if(!running)
         {
