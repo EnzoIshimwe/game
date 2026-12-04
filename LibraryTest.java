@@ -48,4 +48,13 @@ public class LibraryTest
         library2.addGame(game2);
         library2.listByAgeRating(AgeRating.EVERYONE);
     }
+
+    @Test
+    public void SessionTest()
+    {
+        Library library3 = new Library("Steam");
+        Game game4 = new Game("Mario", Genre.ACTION, Platform.PC, AgeRating.EVERYONE);
+        GameSession gameSess2 = new GameSession(game4, 10.2);
+    }
 }
+
