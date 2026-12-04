@@ -8,7 +8,7 @@ import java.util.Objects;
 public class Game
 {
     // instance variables - replace the example below with your own
-    private String GameName;
+    private String title;
     private Platform platform;
     private Genre genre;
     private AgeRating ageRating;
@@ -25,15 +25,15 @@ public class Game
         this.genre = genre;
         this.platform = platform;
         this.ageRating = ageRating;
-        this.rating = 0.0;
+        this.rating = -1.0;
         
     }
     // getters section--------------------------------------------------
-    public String getitle(){return title;}
+    public String getTitle(){return title;}
     public Genre getGenre(){return genre;}
     public Platform getPlatform(){return platform;}
     public AgeRating getAgeRating(){return ageRating;}
-    public double getRating(){return rating; } 
+    public double getRating(){return rating;} 
     //setters section--------------------------------------------------------
     public void setTitle(String title){this.title = title;}
     public void setGenre(Genre genre){this.genre = genre;}
@@ -54,6 +54,11 @@ public class Game
          return Objects.equals(title, other.title)
           && platform == other.platform;
      }
+     public int hashCode()
+         {
+             return Objects.hash(title, platform);
+         }
+     
      //toString method--------------------------------------------------------------
      public String toString(){
         return "title: " + title
@@ -63,5 +68,4 @@ public class Game
         + "Rating: " + rating + "/10.0";
         }
      
-  
 }

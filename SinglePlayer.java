@@ -13,8 +13,9 @@ public class SinglePlayer extends Game
     /**
      * Constructor for objects of class SinglePlayer
      */
-    public SinglePlayer(int storyProgress)
+    public SinglePlayer(String title, Genre genre, Platform platform, AgeRating ageRating,int storyProgress)
     {
+        super(title, genre, platform,ageRating);
         this.storyProgress = storyProgress;
     }
     public int getStoryProgress()

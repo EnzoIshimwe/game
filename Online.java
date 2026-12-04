@@ -13,6 +13,18 @@ public class Online extends Game
      /**
      * Constructor for objects of class Online
      */
+    
+    public Online(String title, Genre genre, Platform platform, AgeRating ageRating,String serverName)
+    
+    {
+        super(title, genre, platform,ageRating);
+        this.serverName = serverName;
+    }
+     public String getServerName()
+    {
+        return serverName;
+    
+    }
      public void setServerName(String serverName)
     {
         this.serverName = serverName;

@@ -8,15 +8,18 @@
 public class GameSession
 {
     // instance variables - replace the example below with your own
-    private int x;
-
+    private Game game;
+    private double durationSeconds;
+    private long StartTime;
+    private boolean running;
+    
     /**
      * Constructor for objects of class GameSession
      */
-    public GameSession()
+    public GameSession(Game game, double durationSeconds)
     {
         // initialise instance variables
-        x = 0;
+        
     }
 
     /**
@@ -25,9 +28,9 @@ public class GameSession
      * @param  y  a sample parameter for a method
      * @return    the sum of x and y
      */
-    public int sampleMethod(int y)
+    public void Gm()
     {
         // put your code here
-        return x + y;
+        
     }
 }

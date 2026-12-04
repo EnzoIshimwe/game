@@ -42,9 +42,9 @@ public class Library
     //
     public void listByPlatform(Platform platform){
         for(int i= 0; i < games.size(); i++){
-            Game game = game.get(i);
+            Game game = games.get(i);
             
-            if(game.getPlatform.equals(platform)){
+            if(game.getPlatform().equals(platform)){
             System.out.println(game);
             }
         }

@@ -13,8 +13,9 @@ public class MultiPlayer extends Game
     /**
      * Constructor for objects of class MultiPlayer
      */
-    public MultiPlayer(int playerCount)
+    public MultiPlayer(String title, Genre genre, Platform platform, AgeRating ageRating,int playerCount)
     {
+        super(title, genre, platform,ageRating);
         this.playerCount = playerCount;
     }
     public int getPlayerCount()
