@@ -47,7 +47,7 @@ public class GameSession
         } 
     }
     public boolean isRunning(){return running;}
-    public double  getDurationSseconds()
+    public double  getDurationSeconds()
     {
         if (running)
         {
@@ -67,11 +67,15 @@ public class GameSession
             }    
     }
     public String playtime(){
-         long totalSeconds = (long) getDurationSseconds();
+         long totalSeconds = (long) getDurationSeconds();
          long hours = totalSeconds / 3600;
-         long minutes = (totalSeconds % 3600);
+         long minutes = (totalSeconds % 3600)/ 60;
          long seconds = totalSeconds % 60;
-         return (hours + ":"+ minutes+ ":"+ seconds);     
+         String minutesText = ""+ minutes;
+         String secondsText = ""+ seconds;
+         if(minutes<10){minutesText = "0"+ minutes;}
+         if(seconds<10){secondsText = "0"+ seconds;}
+         return (hours + ":"+ minutesText+ ":"+ secondsText);     
     
     }
     

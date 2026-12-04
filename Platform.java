@@ -7,5 +7,5 @@
  */
 public enum Platform
 {
-    XBOX, PC, PLAYSTATION
+    XBOX, PC, PLAYSTATION, NINTENDO
 }
