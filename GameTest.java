@@ -84,7 +84,7 @@ public class GameTest
     public void TestOnDifferentPlatform()
         {
            Game game1 = new Game("Minecraft",Genre.ADVENTURE, Platform.PC, AgeRating.EVERYONE_10_PLUS);
-           Game game2 = new Game("Minecraft",Genre.ADVENTURE, Platform.PC, AgeRating.EVERYONE_10_PLUS);
+           Game game2 = new Game("Minecraft",Genre.ADVENTURE, Platform.XBOX, AgeRating.EVERYONE_10_PLUS);
            assertNotEquals(game1, game2);
     
         }    

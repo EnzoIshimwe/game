@@ -12,7 +12,7 @@ public class Game
     private Platform platform;
     private Genre genre;
     private AgeRating ageRating;
-    private double rating;
+    private double rating = 0.0;
 
     /**
      * Constructor for objects of class Game
@@ -24,9 +24,7 @@ public class Game
         this.title = title;
         this.genre = genre;
         this.platform = platform;
-        this.ageRating = ageRating;
-        this.rating = -1.0;
-        
+        this.ageRating = ageRating;        
     }
     // getters section--------------------------------------------------
     public String getTitle(){return title;}

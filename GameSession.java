@@ -1,3 +1,4 @@
+import java.util.Objects;
 
 /**
  * Write a description of class GameSession here.
@@ -12,6 +13,7 @@ public class GameSession
     private double durationSeconds;
     private long StartTime;
     private boolean running;
+    private String sessionName;
     
     /**
      * Constructor for objects of class GameSession
@@ -19,18 +21,65 @@ public class GameSession
     public GameSession(Game game, double durationSeconds)
     {
         // initialise instance variables
-        
+        this.game = game;
+        this.durationSeconds =0.0;
+        this.running = false;
+        setDurationseconds(durationSeconds);
     }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public void Gm()
+    public Game getGame(){return game;}
+    public void setGame(Game game){this.game = game;}
+    public String getSessionName(){return sessionName;}
+    public void startSession(){
+        if(!running)
+        {
+            StartTime = System.currentTimeMillis();
+            running = true;
+        }
+    }
+    public void stopSession(){
+            if(running)
+        {
+             long endTime = System.currentTimeMillis();
+             durationSeconds += (endTime - StartTime) / 1000.0;
+             running = false;
+        } 
+    }
+    public boolean isRunning(){return running;}
+    public double  getDurationSseconds()
     {
-        // put your code here
-        
+        if (running)
+        {
+            long currentTime = System.currentTimeMillis();
+            return durationSeconds + (currentTime - StartTime) / 1000.0; 
+        }
+        return durationSeconds;
     }
+    public void setDurationseconds(double durationSeconds)
+    {
+        if (!running && durationSeconds >= 0 && !Double.isInfinite(durationSeconds))
+        {
+          this.durationSeconds = durationSeconds;  
+        }else
+            {
+                System.out.println("Stop timer");
+            }    
+    }
+    public String playtime(){
+         long totalSeconds = (long) getDurationSseconds();
+         long hours = totalSeconds / 3600;
+         long minutes = (totalSeconds % 3600);
+         long seconds = totalSeconds % 60;
+         return (hours + ":"+ minutes+ ":"+ seconds);     
+    
+    }
+    
+    public boolean equsls(Object obj)
+    {
+        if(this == obj){return true;}
+        if(!(obj instanceof GameSession)){return false;}
+        GameSession other = (GameSession) obj;
+        return Objects.equals(game, other.game) && Double.compare(durationSeconds, other.durationSeconds) == 0; 
+    }
+    public int Hashcode(){return Objects.hash(game, durationSeconds);}
+    public String toString() { return "Game:" + game.getTitle()+ "Playtime:"+ playtime();}
 }

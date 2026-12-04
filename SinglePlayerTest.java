@@ -41,9 +41,10 @@ public class SinglePlayerTest
     }
 
     @Test
-    public void testStoryProgress()
+    public void testStoryProgress(String title, Genre genre, Platform platform,
+                   AgeRating ageRating,int storyProgress)
     {
-        SinglePlayer singlePl1 = new SinglePlayer(50);
+        SinglePlayer singlePl1 = new SinglePlayer("Elden Ring",Genre.ADVENTURE, Platform.PC, AgeRating.EVERYONE_10_PLUS, 50);
         singlePl1.getStoryProgress();
     }
 }

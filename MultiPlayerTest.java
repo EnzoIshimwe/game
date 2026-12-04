@@ -41,9 +41,9 @@ public class MultiPlayerTest
     }
 
     @Test
-    public void MultiplayerTest()
+    public void MultiplayerTest(String title, Genre genre, Platform platform, AgeRating ageRating, int playerCount)
     {
-        MultiPlayer multiPla1 = new MultiPlayer(5);
+        MultiPlayer multiPla1 = new MultiPlayer("Minecraft",Genre.ADVENTURE, Platform.PC, AgeRating.EVERYONE_10_PLUS, 5);
         assertEquals(5, multiPla1.getPlayerCount());
     }
 }
