@@ -59,6 +59,14 @@ public class Library
     }
     
     public void listTopRatedGames(){
+         int i = 0;
+         while(i < games.size()){
+             Game game = games.get(i);
+             if(game.getRating() >=7){
+                 System.out.println(game.toString());
+             }
+             i++;
+         }
     
     }
     
@@ -67,14 +75,22 @@ public class Library
     }
     
     public void addSession(GameSession gameSession){
+        sessions.put(gameSession.getPlaytime(),
+                     gameSession.getnameSession());
     
     }
     
     public void printSessionLog(){
+        for(String sessionName : sessions.keySet()){
+            System.out.println(sessionName + ":" + sessions.get(sessionName));
+            
+        }
     }
     
     public void listAllGames(){
-        
+        for(Game game: games) {
+           Systm.out.println(game.toString()); 
+        }
     }
 }
  
