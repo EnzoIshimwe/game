@@ -86,6 +86,20 @@ public class GameTest
            Game game1 = new Game("Minecraft",Genre.ADVENTURE, Platform.PC, AgeRating.EVERYONE_10_PLUS);
            Game game2 = new Game("Minecraft",Genre.ADVENTURE, Platform.XBOX, AgeRating.EVERYONE_10_PLUS);
            assertNotEquals(game1, game2);
-    
         }    
-}    
+
+    @Test
+    public void TestEquals()
+    {
+        Game game1 = new Game("Roblox", Genre.ADVENTURE, Platform.PC, AgeRating.EVERYONE_10_PLUS);
+        Game game2 = new Game("Roblox", Genre.ADVENTURE, Platform.PC, AgeRating.EVERYONE_10_PLUS);
+        Game game3 = new Game("Roblox", Genre.ADVENTURE, Platform.PLAYSTATION, AgeRating.EVERYONE_10_PLUS);
+        Game game4 = new Game("Fortnite", Genre.ACTION, Platform.PC, AgeRating.TEEN);
+        assertEquals(true, game1.equals(game2));
+        assertEquals(false, game1.equals(game3));
+        assertEquals(false, game1.equals(game4));
+        assertEquals(true, game1.equals(game1));
+        assertEquals(false, game1.equals(null));
+    }
+}
+    
