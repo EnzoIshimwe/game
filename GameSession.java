@@ -79,13 +79,13 @@ public class GameSession
     
     }
     
-    public boolean equsls(Object obj)
+    public boolean equals(Object obj)
     {
         if(this == obj){return true;}
         if(!(obj instanceof GameSession)){return false;}
         GameSession other = (GameSession) obj;
         return Objects.equals(game, other.game) && Double.compare(durationSeconds, other.durationSeconds) == 0; 
     }
-    public int Hashcode(){return Objects.hash(game, durationSeconds);}
+    public int hashcode(){return Objects.hash(game, durationSeconds);}
     public String toString() { return "Game:" + game.getTitle()+ "Playtime:"+ playtime();}
 }

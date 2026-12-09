@@ -37,7 +37,7 @@ public class Game
     public void setGenre(Genre genre){this.genre = genre;}
     public void setPlatform(Platform platform){this.platform = platform;}
     public void setAgeRating(AgeRating ageRating){this.ageRating = ageRating;}
-    public void setRating(double Rating){    
+    public void setRating(double rating){    
         if(rating>= 0.0 && rating<10.0)
         {
             this.rating = rating;
@@ -59,11 +59,11 @@ public class Game
      
      //toString method--------------------------------------------------------------
      public String toString(){
-        return "title: " + title
-        + "Genre: " + genre
-        + "Platform: " + platform
-        + "Age Rating: " + ageRating
-        + "Rating: " + rating + "/10.0";
+        return "Title: " + title
+        + "  Genre: " + genre
+        + "  Platform: " + platform
+        + "  Age Rating: " + ageRating
+        + "  Rating: " + rating + "/10.0";
         }
      
 }
