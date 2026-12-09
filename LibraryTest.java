@@ -43,7 +43,7 @@ public class LibraryTest
     @Test
     public void LibraryTest()
     {
-        Library library2 = new Library("Steam");
+        Library library2 = new Library("Steam","Test");
         Game game2 = new Game("Zelda", Genre.ADVENTURE, Platform.PC, AgeRating.EVERYONE);
         library2.addGame(game2);
         library2.listByAgeRating(AgeRating.EVERYONE);
@@ -52,7 +52,7 @@ public class LibraryTest
     @Test
     public void SessionTest()
     {
-        Library library3 = new Library("Steam");
+        Library library3 = new Library("Steam","Test");
         Game game4 = new Game("Mario", Genre.ACTION, Platform.PC, AgeRating.EVERYONE);
         GameSession gameSess2 = new GameSession(game4, 10.2);
     }
