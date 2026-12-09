@@ -18,10 +18,11 @@ public class Library
     /**
      * Constructor for objects of class Library
      */
-    public Library(String gameName)
-    { this.game = gameName;
+    public Library(String game,String gameSession)
+    { this.game = game;
       this.games = new ArrayList<>();
       this.sessions = new HashMap<>();
+      this.gameSession = gameSession;
     
         
     }
@@ -30,16 +31,16 @@ public class Library
     games.add(game);
         
     }
-    //
+    //display all games belonging to a specific genre.
     public void listByGenre(Genre genre){
         for(Game game:games){
             if(game.getGenre().equals(genre)){
-                System.out.println(game.toString());
+                System.out.println(game);
                 
             }
         }
     }
-    //
+    //this method displays game based on their platform.
     public void listByPlatform(Platform platform){
         for(int i= 0; i < games.size(); i++){
             Game game = games.get(i);
@@ -52,7 +53,7 @@ public class Library
     //
     public void listByAgeRating(AgeRating ageRating){
       for(Game game: games){
-          if (game.getAgeRating() == ageRating) {
+          if (game.getAgeRating().equals(ageRating)){
               System.out.println(game);
           }
       }
@@ -63,7 +64,7 @@ public class Library
          while(i < games.size()){
              Game game = games.get(i);
              if(game.getRating() >=7){
-                 System.out.println(game.toString());
+                 System.out.println(game);
              }
              i++;
          }
@@ -89,7 +90,7 @@ public class Library
     
     public void listAllGames(){
         for(Game game: games) {
-           System.out.println(game.toString()); 
+           System.out.println(game); 
         }
     }
 }
