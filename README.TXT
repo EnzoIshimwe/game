@@ -10,25 +10,30 @@ Features
 - View all games
 - Search games by genre, platform, or age rating
 - View game details and rate games
-- Record game sessions
+- View top-rated games
 - Add new games
+- Start and stop game sessions
+- Track the time played
+- View game session history
+- Navigate the library through a text menu
 
 Classes
-
-- GameLibrary: Stores and manages games.
+- Main: Runs the program, creates five sample games, displays the text menu, and allows the user to select different options.
+- Library: Stores and manages games and game sessions.
 - Game: Contains the information shared by all games.
-- SinglePlayerGame: Represents a single-player game.
-- MultiplayerGame: Represents a multiplayer game.
-- OnlineGame: Represents an online game.
-- GameSession: Records a game and the time played.
+- SinglePlayerGame: Represents a single-player game and tracks story progress.
+- MultiplayerGame: Represents a multiplayer game and its maximum number of players.
+- OnlineGame: Represents an online game and its server name.
+- GameSession: Records game sessions, tracks playtime, starts and stops sessions, and checks if a session is running.
 
 Enums
 
-- Genre: The type of game, such as RPG, sports, or action.
-- Platform: Where the game is played, such as PC or PlayStation.
-- AgeRating: The recommended age rating for a game.
+- Genre: Action, adventure, sports, racing, and puzzle.
+- Platform: PC, Xbox, and PlayStation.
+- AgeRating: Everyone, Everyone 10+, Teen, and Mature.
 
 Technologies
 
 - Java
+- BlueJ
 - ArrayList
