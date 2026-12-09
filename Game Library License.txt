@@ -1,0 +1,9 @@
+Game Library License
+
+Copyright (c) 2026 Game Library Team
+
+Anyone is allowed to use, copy, modify, and share this project as long as credit is given to the original creators.
+
+This project is provided without any warranty.
+
+Project: https://github.com/EnzoIshimwe/game
